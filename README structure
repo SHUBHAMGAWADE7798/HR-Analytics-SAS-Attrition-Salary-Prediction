@@ -1,0 +1,46 @@
+# HR-Analytics-SAS-Attrition-Salary-Prediction
+
+**SAS project:** Exploratory Data Analysis, Predictive Modeling (GLMSELECT), Binary & Multinomial Logistic Regression, Decision Tree for employee attrition and salary determinants.
+
+## 🔍 Project overview
+This project analyses an HR dataset (1,480 employees, 38 variables) to:
+- Predict employee attrition (Yes/No)
+- Model monthly income determinants
+- Provide actionable HR insights and decision rules
+
+## 🧰 Tools & technologies
+- SAS (PROC IMPORT, PROC SGPLOT, PROC GLMSELECT, PROC LOGISTIC, PROC HPLOGISTIC, PROC HPSPLIT)
+- (Optionally) Python/R for auxiliary visualization
+
+## 🚦 Repository structure
+- `data/` - dataset (not included; see data/README.md)
+- `code/` - SAS scripts used for data cleaning, EDA, modeling
+- `results/` - figures, model summaries, metrics
+- `docs/` - final report and slides (includes `shubs.pdf`)
+
+## 📁 Files of interest
+- `docs/shubs.pdf` — full project report (EDA, code snippets, outputs)
+- `code/import_and_clean.sas` — data import & missing value imputation
+- `code/eda_plots.sas` — EDA plots
+- `code/glmselect_model.sas` — salary prediction model
+- `code/logistic_regression.sas` — attrition model
+- `code/decision_tree.sas` — decision tree & rules
+
+## 🔬 Key results (summary)
+- AUC (decision tree): 0.6842 (fair performance)
+- High-risk attrition cluster: Overtime = Yes + Low Income + Low Job Satisfaction
+- Major predictors for salary: JobLevel, TotalWorkingYears, YearsAtCompany
+
+## 📥 How to run
+1. Open SAS or SAS University Edition.
+2. Load CSV into `work.hr_data` using `PROC IMPORT` (see `code/import_and_clean.sas`).
+3. Run scripts in `code/` in the order: import → eda → modeling.
+
+## 📜 License
+This project is licensed under the MIT License — see `LICENSE`.
+
+## 🤝 Contributing
+Feel free to open issues, suggest improvements, or submit PRs.
+
+## ✉️ Contact
+Shubham Gawade — add your email or GitHub handle here.
