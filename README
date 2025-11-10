@@ -1,0 +1,6 @@
+# inside your repo folder
+git add .
+git commit -m "Initial commit: add project structure, code, and report"
+git branch -M main
+git remote add origin git@github.com:YOURUSERNAME/HR-Analytics-SAS-Attrition-Salary-Prediction.git
+git push -u origin main
